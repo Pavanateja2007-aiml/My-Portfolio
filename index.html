@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pavanateja Vemuri — AI/ML Engineer &amp; Researcher</title>
+    <meta
+      name="description"
+      content="Portfolio of Vemuri Venkata Satya Markandeya Pavanateja — AI/ML Engineer, Research-Driven Builder, and Scientific Thinker."
+    />
+    <meta property="og:title" content="Pavanateja Vemuri — AI/ML Engineer &amp; Researcher" />
+    <meta
+      property="og:description"
+      content="Portfolio of Vemuri Venkata Satya Markandeya Pavanateja — AI/ML Engineer, Research-Driven Builder, and Scientific Thinker."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('pv_portfolio_theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          var root = document.documentElement;
+          root.classList.toggle('dark', theme === 'dark');
+          root.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAFAFA] text-[#111113] dark:bg-[#050505] dark:text-[#F4F4F5] antialiased selection:bg-[#2563EB] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
