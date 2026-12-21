@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en" class="dark scroll-smooth">
   <head>
@@ -11,54 +10,65 @@
       content="8Nkv7selO0hFMVYcQB48SsHJ3iBS7OyHvv5fsPvG17g"
     />
 
+    <!-- Primary SEO Metadata -->
     <title>Pavanateja Vemuri — AI/ML Engineer &amp; Researcher</title>
-
     <meta
       name="description"
-      content="Portfolio of Vemuri Venkata Satya Markandeya Pavanateja — AI/ML Engineer, Research-Driven Builder, and Scientific Thinker."
+      content="Official portfolio of Vemuri Venkata Satya Markandeya Pavanateja — AI/ML Engineer, Research-Driven Builder, and Scientific Thinker. Explore AI, machine learning, deep learning, generative AI, and research projects."
+    />
+    <meta name="author" content="Vemuri Venkata Satya Markandeya Pavanateja" />
+    <meta name="robots" content="index, follow" />
+    <link
+      rel="canonical"
+      href="https://pavanateja-aiml-portfolio.vercel.app/"
     />
 
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://pavanateja-aiml-portfolio.vercel.app/"
+    />
     <meta
       property="og:title"
       content="Pavanateja Vemuri — AI/ML Engineer &amp; Researcher"
     />
-
     <meta
       property="og:description"
-      content="Portfolio of Vemuri Venkata Satya Markandeya Pavanateja — AI/ML Engineer, Research-Driven Builder, and Scientific Thinker."
+      content="Explore the portfolio, AI/ML projects, and research work of Pavanateja Vemuri."
     />
 
-    <meta property="og:type" content="website" />
+    <!-- Twitter Metadata -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Pavanateja Vemuri — AI/ML Engineer &amp; Researcher"
+    />
+    <meta
+      name="twitter:description"
+      content="AI/ML Engineer, Research-Driven Builder, and Scientific Thinker."
+    />
 
+    <!-- Theme Initialization -->
     <script>
       (function () {
         try {
-          var saved = localStorage.getItem('pv_portfolio_theme');
+          var saved = localStorage.getItem("pv_portfolio_theme");
           var theme =
-            saved === 'light' || saved === 'dark' ? saved : 'dark';
+            saved === "light" || saved === "dark" ? saved : "dark";
 
           var root = document.documentElement;
-          root.classList.toggle('dark', theme === 'dark');
+          root.classList.toggle("dark", theme === "dark");
           root.dataset.theme = theme;
         } catch (e) {}
       })();
     </script>
-
-    <script
-      type="module"
-      crossorigin
-      src="/assets/index-DsWowTN8.js"
-    ></script>
-
-    <link
-      rel="stylesheet"
-      crossorigin
-      href="/assets/index-kMQQ9thx.css"
-    />
   </head>
 
   <body class="bg-[#FAFAFA] text-[#111113] dark:bg-[#050505] dark:text-[#F4F4F5] antialiased selection:bg-[#2563EB] selection:text-white">
     <div id="root"></div>
+
+    <!-- Vite + React + TypeScript Entry Point -->
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
